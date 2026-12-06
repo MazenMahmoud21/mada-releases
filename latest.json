@@ -1,27 +1,27 @@
 {
-  "tag_name": "v2.14",
-  "name": "Mada Browser v2.14",
-  "version_name": "2.14",
-  "version_code": 16,
-  "body": "• Frosted glass download sheet with anti-slip touch stability & full draft state preservation\n• Crisp browser header with zero blur bleed & quick New Tab (+) action\n• Google-first Universal Search with Home search box integration & login-free TikTok/Instagram discovery\n• Compact 2×2 icon-grid Home folders that expand smoothly on tap\n• Redesigned Settings icons, faster subtitle burning with first-use notice, capture liquid effect on Watch/Download pills, StreamRuby/EgyDead anti-adblock bypass & instant lowest-quality YouTube fast start",
-  "html_url": "https://github.com/MazenMahmoud21/mada-releases/releases/tag/v2.14",
-  "published_at": "2026-12-06T05:03:31Z",
-  "apk_url": "https://github.com/MazenMahmoud21/mada-releases/releases/download/v2.14/mada-browser-release-arm64.apk",
+  "tag_name": "v2.15",
+  "name": "Mada Browser v2.15",
+  "version_name": "2.15",
+  "version_code": 17,
+  "body": "• Permanent release signing certificate for seamless in-place OTA auto-updates\n• Instant install-permission state refresh + pre-install signature check in App Updates\n• Includes all v2.14 upgrades: frosted download sheet with anti-slip & draft memory, header blur clip & New Tab (+), Google-first search & login-free TikTok/Instagram discovery, compact 2×2 Home folders, redesigned Settings icons, faster subtitle burning + first-use notice, StreamRuby/EgyDead bypass & YouTube lowest-quality fast start",
+  "html_url": "https://github.com/MazenMahmoud21/mada-releases/releases/tag/v2.15",
+  "published_at": "2026-12-06T05:59:40Z",
+  "apk_url": "https://github.com/MazenMahmoud21/mada-releases/releases/download/v2.15/mada-browser-release-arm64.apk",
   "apk_name": "mada-browser-release-arm64.apk",
-  "apk_size": 41191767,
-  "apk_sha256": "d87aa27044b76bcc8ae4fb4152cf7e49ab82a6e4ca391995bec803acadcb20e4",
+  "apk_size": 41192111,
+  "apk_sha256": "e7487f2e57964edf29cf0736a7de364064f8183db924a6e286dc2b0a4c7cd0f5",
   "assets": [
     {
       "name": "mada-browser-release-arm64.apk",
-      "browser_download_url": "https://github.com/MazenMahmoud21/mada-releases/releases/download/v2.14/mada-browser-release-arm64.apk",
-      "size": 41191767,
-      "sha256": "d87aa27044b76bcc8ae4fb4152cf7e49ab82a6e4ca391995bec803acadcb20e4"
+      "browser_download_url": "https://github.com/MazenMahmoud21/mada-releases/releases/download/v2.15/mada-browser-release-arm64.apk",
+      "size": 41192111,
+      "sha256": "e7487f2e57964edf29cf0736a7de364064f8183db924a6e286dc2b0a4c7cd0f5"
     },
     {
       "name": "mada-browser-release-arm32.apk",
-      "browser_download_url": "https://github.com/MazenMahmoud21/mada-releases/releases/download/v2.14/mada-browser-release-arm32.apk",
-      "size": 38531997,
-      "sha256": "68898e88860102a171d19bea22bc08816cf6d022e7326c506c36456d64466a94"
+      "browser_download_url": "https://github.com/MazenMahmoud21/mada-releases/releases/download/v2.15/mada-browser-release-arm32.apk",
+      "size": 38532337,
+      "sha256": "7443756a237fc68cecece903b233beacbd7a48a7a6bcc5dfc174acc8316cdcff"
     }
   ]
 }
