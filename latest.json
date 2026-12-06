@@ -1,27 +1,27 @@
 {
-  "tag_name": "v2.17",
-  "name": "Mada Browser v2.17",
-  "version_name": "2.17",
-  "version_code": 19,
-  "body": "• إصلاح شامل لنظام التحديث التلقائي: استئناف التحميل تلقائياً، خادم بديل، وتنظيف الملفات المؤقتة القديمة\n• تشغيل أسرع لفيديوهات يوتيوب بدون تجمّد أو بطء في فتح الجودات\n• تثبيت شريط المتصفح العلوي (Header) في مكانه دائماً أثناء التمرير مع الحفاظ على انسيابية الشريط السفلي\n• تحسين سلاسة الريلز على إنستغرام واستقرار وسرعة التحميل بدون تهنيج\n• Resumable multi-mirror OTA updates with strict SHA-256 cache check, faster freeze-free YouTube, fixed browser header, smoother Instagram & lag-free downloads",
-  "html_url": "https://github.com/MazenMahmoud21/mada-releases/releases/tag/v2.17",
-  "published_at": "2026-12-06T08:50:49Z",
-  "apk_url": "https://github.com/MazenMahmoud21/mada-releases/releases/download/v2.17/mada-browser-release-arm64.apk",
+  "tag_name": "v2.18",
+  "name": "Mada Browser v2.18",
+  "version_name": "2.18",
+  "version_code": 20,
+  "body": "• إصلاح تداخل أزرار التشغيل فوق بطاقة خطأ المشغّل المدمج وإظهار زر الرجوع وفتح الصفحة الأصلية دائماً أثناء تحديث رابط البث\n• تحسين استئناف الأفلام من قسم المشاهدة أونلاين (مثل Cinejoy ومواقع الـ iframe) بحفظ ترويسات Referer/Origin وكوكيز الإطارات وتجديد الرابط بسلاسة\n• تحسين مظهر بطاقة المشاهدة أونلاين وإزالة تداخل أيقونة الموقع خلف زر التشغيل\n• يشمل إصلاحات v2.17 لنظام التحديث التلقائي القابل للاستئناف مع خادم بديل، وتشغيل يوتيوب السريع، وثبات الهيدر وسلاسة إنستغرام\n• Cleaner player error/refresh overlays with zero button overlap, upgraded iframe/SPA stream recovery for Online Watching, and refined library card thumbnails",
+  "html_url": "https://github.com/MazenMahmoud21/mada-releases/releases/tag/v2.18",
+  "published_at": "2026-12-06T10:13:32Z",
+  "apk_url": "https://github.com/MazenMahmoud21/mada-releases/releases/download/v2.18/mada-browser-release-arm64.apk",
   "apk_name": "mada-browser-release-arm64.apk",
-  "apk_size": 41197603,
-  "apk_sha256": "93aa6f6c9ce406218f565825d507e82d5fc881dab3c0d9c11d4476d1243d70ac",
+  "apk_size": 41200803,
+  "apk_sha256": "d5c9251db3728ec9cad042fdaacec9c0d8e2c0150301aa7137cac6b8c22c17b4",
   "assets": [
     {
       "name": "mada-browser-release-arm64.apk",
-      "browser_download_url": "https://github.com/MazenMahmoud21/mada-releases/releases/download/v2.17/mada-browser-release-arm64.apk",
-      "size": 41197603,
-      "sha256": "93aa6f6c9ce406218f565825d507e82d5fc881dab3c0d9c11d4476d1243d70ac"
+      "browser_download_url": "https://github.com/MazenMahmoud21/mada-releases/releases/download/v2.18/mada-browser-release-arm64.apk",
+      "size": 41200803,
+      "sha256": "d5c9251db3728ec9cad042fdaacec9c0d8e2c0150301aa7137cac6b8c22c17b4"
     },
     {
       "name": "mada-browser-release-arm32.apk",
-      "browser_download_url": "https://github.com/MazenMahmoud21/mada-releases/releases/download/v2.17/mada-browser-release-arm32.apk",
-      "size": 38537833,
-      "sha256": "645eda8e23e0295d07d6a9b602f28b2fec5e826b9263496be4d5d5531adbb222"
+      "browser_download_url": "https://github.com/MazenMahmoud21/mada-releases/releases/download/v2.18/mada-browser-release-arm32.apk",
+      "size": 38541029,
+      "sha256": "e2ff26ba166552d032a4e30be65e7a80b3972e2056ce7bea77502573a5226090"
     }
   ]
 }
