@@ -1,0 +1,31 @@
+name: Publish Mada Release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout release binaries
+        uses: actions/checkout@v4
+
+      - name: Publish GitHub Release with APKs & OTA Manifest
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ github.ref_name }}
+          name: Mada Browser ${{ github.ref_name }}
+          body: |
+            Official Mada Browser ${{ github.ref_name }} release for Android (`arm64-v8a` and `armeabi-v7a`).
+            
+            - **Most modern Android phones (64-bit)**: download `mada-browser-release-arm64.apk`
+            - **Older 32-bit Android phones**: download `mada-browser-release-arm32.apk`
+          files: |
+            apks/mada-browser-release-arm64.apk
+            apks/mada-browser-release-arm32.apk
+            latest.json

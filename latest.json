@@ -1,0 +1,27 @@
+{
+  "tag_name": "v2.12",
+  "name": "Mada Browser v2.12",
+  "version_name": "2.12",
+  "version_code": 14,
+  "body": "• Turbo Fast 16x multi-socket downloader with live boost control\n• Universal bottom-nav Quick Search (YouTube, Google & social)\n• Automatic video link capture & instant download\n• Refined Settings design & public OTA auto-updates with SHA-256 verification",
+  "html_url": "https://github.com/MazenMahmoud21/mada-releases/releases/tag/v2.12",
+  "published_at": "2026-12-06T00:37:49Z",
+  "apk_url": "https://github.com/MazenMahmoud21/mada-releases/releases/download/v2.12/mada-browser-release-arm64.apk",
+  "apk_name": "mada-browser-release-arm64.apk",
+  "apk_size": 41161539,
+  "apk_sha256": "b25754d3e0057ab8532b09667f99a29bc73be2fb4ffa45470a31aa37ad176ceb",
+  "assets": [
+    {
+      "name": "mada-browser-release-arm64.apk",
+      "browser_download_url": "https://github.com/MazenMahmoud21/mada-releases/releases/download/v2.12/mada-browser-release-arm64.apk",
+      "size": 41161539,
+      "sha256": "b25754d3e0057ab8532b09667f99a29bc73be2fb4ffa45470a31aa37ad176ceb"
+    },
+    {
+      "name": "mada-browser-release-arm32.apk",
+      "browser_download_url": "https://github.com/MazenMahmoud21/mada-releases/releases/download/v2.12/mada-browser-release-arm32.apk",
+      "size": 38501765,
+      "sha256": "c0e1ea51fb148f83f22cc2a00c9a89d4fc98455da52cffdff3020579fc5619b5"
+    }
+  ]
+}
