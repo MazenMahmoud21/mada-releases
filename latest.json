@@ -1,27 +1,27 @@
 {
-  "tag_name": "v2.20",
-  "name": "Mada Browser v2.20",
-  "version_name": "2.20",
-  "version_code": 22,
-  "body": "• تخصيص كامل للشريط العلوي والسفلي مع إخفاء الشريط العلوي تلقائياً أثناء التمرير والتحكم في حركته من الإعدادات\n• تثبيت زر البحث وأزرار الشريط العلوي على اليمين في اللغة العربية وحل تداخل الشريط السفلي مع يوتيوب وإنستغرام وتيك توك\n• نافذة منبثقة وإشعار تلقائي عند توفر تحديث جديد مع عرض أبرز الإصلاحات والتحسينات\n• تحسين تصميم المكتبة وإضافة العرض الشبكي، وإزالة الفيديوهات المحمّلة تلقائياً من المشاهدة لاحقاً ومتابعة المشاهدة\n• ترقية مشغل الفيديو بأزرار التالي والسابق وتخصيص كامل للترجمة وتحميل ملفات الترجمة (SRT) بشكل منفصل من أي موقع\n• تسريع التحميلات بتحميل الصوت والفيديو بالتوازي وتحسين سرعة مانع الإعلانات بدون إبطاء المواقع\n• إضافة الإبلاغ عن المشاكل واقتراح الميزات وإرسال الأخطاء، وإخفاء الرسائل التقنية عن المستخدم\n• حفظ المكتبة والإعدادات والنسخ الاحتياطي لاستعادتها تلقائياً بعد إعادة التثبيت",
-  "html_url": "https://github.com/MazenMahmoud21/mada-releases/releases/tag/v2.20",
-  "published_at": "2026-12-06T19:20:18Z",
-  "apk_url": "https://github.com/MazenMahmoud21/mada-releases/releases/download/v2.20/mada-browser-release-arm64.apk",
+  "tag_name": "v2.22",
+  "name": "Mada Browser v2.22",
+  "version_name": "2.22",
+  "version_code": 24,
+  "body": "• دعم شامل لمواقع البث والسيرفرات (FMHY ومجمّعات البث والأنمي والدراما والرياضة) مع إزالة إعلانات البث والمقاطع الدعائية تلقائياً\n• فلتر ذكي يُخفي الفيديوهات والجودات الوهمية التي بالكيلوبايت (< 1 MB) تلقائياً مع الحفاظ على الصوت والريلز\n• دعم تحميل فيديوهات وترجمات وقوائم الكورسات (Coursera وUdemy وedX وTeachable وWistia وغيرها)\n• تشغيل منصات البث الرسمية المحمية بـ Widevine (مثل STARZPLAY وShahid وOSN+ وNetflix) بسلاسة داخل المتصفح وحل تعليق المشغل المدمج\n• تسريع تحميل HLS/DASH بوضع التيربو، وإصلاح تحميل إنستغرام والمحفوظات وقوائم hanime.tv\n• تحسين المشغل المصغّر (PiP) وترتيب أزرار المشغل، والشريط السفلي الزجاجي المتكيّف، وتثبيت الشريط العلوي بأعلى الصفحة فقط\n• نقل الإبلاغ عن المشاكل واقتراح الميزات إلى تبويب مخصص داخل الإعدادات، مع فحص وتحميل وتثبيت التحديثات تلقائياً وبشكل إجباري",
+  "html_url": "https://github.com/MazenMahmoud21/mada-releases/releases/tag/v2.22",
+  "published_at": "2026-12-07T04:56:39Z",
+  "apk_url": "https://github.com/MazenMahmoud21/mada-releases/releases/download/v2.22/mada-browser-release-arm64.apk",
   "apk_name": "mada-browser-release-arm64.apk",
-  "apk_size": 41301403,
-  "apk_sha256": "414e90c956adf7c771b2c5827c9fda9be9c28428311f3ff962ea0f923b02bb0c",
+  "apk_size": 41362335,
+  "apk_sha256": "3059325d462ea7a8bdd3c9907edc3e3dcc050986c1f6b09b9e56ca2b8774644f",
   "assets": [
     {
       "name": "mada-browser-release-arm64.apk",
-      "browser_download_url": "https://github.com/MazenMahmoud21/mada-releases/releases/download/v2.20/mada-browser-release-arm64.apk",
-      "size": 41301403,
-      "sha256": "414e90c956adf7c771b2c5827c9fda9be9c28428311f3ff962ea0f923b02bb0c"
+      "browser_download_url": "https://github.com/MazenMahmoud21/mada-releases/releases/download/v2.22/mada-browser-release-arm64.apk",
+      "size": 41362335,
+      "sha256": "3059325d462ea7a8bdd3c9907edc3e3dcc050986c1f6b09b9e56ca2b8774644f"
     },
     {
       "name": "mada-browser-release-arm32.apk",
-      "browser_download_url": "https://github.com/MazenMahmoud21/mada-releases/releases/download/v2.20/mada-browser-release-arm32.apk",
-      "size": 38641629,
-      "sha256": "01155afd59be560dab162e1042116d22859be780ea22ca6450eb96a8986a69bf"
+      "browser_download_url": "https://github.com/MazenMahmoud21/mada-releases/releases/download/v2.22/mada-browser-release-arm32.apk",
+      "size": 38702565,
+      "sha256": "3b5ea08bd602588306a76d9d0cb73ff20a95e59a31a380294c146db3d2615cde"
     }
   ]
 }
