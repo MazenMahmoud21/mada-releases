@@ -1,27 +1,27 @@
 {
-  "tag_name": "v2.22",
-  "name": "Mada Browser v2.22",
-  "version_name": "2.22",
-  "version_code": 24,
-  "body": "• دعم شامل لمواقع البث والسيرفرات (FMHY ومجمّعات البث والأنمي والدراما والرياضة) مع إزالة إعلانات البث والمقاطع الدعائية تلقائياً\n• فلتر ذكي يُخفي الفيديوهات والجودات الوهمية التي بالكيلوبايت (< 1 MB) تلقائياً مع الحفاظ على الصوت والريلز\n• دعم تحميل فيديوهات وترجمات وقوائم الكورسات (Coursera وUdemy وedX وTeachable وWistia وغيرها)\n• تشغيل منصات البث الرسمية المحمية بـ Widevine (مثل STARZPLAY وShahid وOSN+ وNetflix) بسلاسة داخل المتصفح وحل تعليق المشغل المدمج\n• تسريع تحميل HLS/DASH بوضع التيربو، وإصلاح تحميل إنستغرام والمحفوظات وقوائم hanime.tv\n• تحسين المشغل المصغّر (PiP) وترتيب أزرار المشغل، والشريط السفلي الزجاجي المتكيّف، وتثبيت الشريط العلوي بأعلى الصفحة فقط\n• نقل الإبلاغ عن المشاكل واقتراح الميزات إلى تبويب مخصص داخل الإعدادات، مع فحص وتحميل وتثبيت التحديثات تلقائياً وبشكل إجباري",
-  "html_url": "https://github.com/MazenMahmoud21/mada-releases/releases/tag/v2.22",
-  "published_at": "2026-12-07T04:56:39Z",
-  "apk_url": "https://github.com/MazenMahmoud21/mada-releases/releases/download/v2.22/mada-browser-release-arm64.apk",
+  "tag_name": "v2.23",
+  "name": "Mada Browser v2.23",
+  "version_name": "2.23",
+  "version_code": 25,
+  "body": "• إصلاح تسجيل الدخول بواسطة حساب جوجل (Google Sign-In) بالكامل داخل المتصفح عبر نوافذ OAuth تفاعلية معزولة تحافظ على window.opener وهوية كروم القياسية على نطاقات المصادقة مع استمرار حجب الإعلانات والنوافذ المنبثقة\n• إعادة تصميم شعار متصفح مدى بالكامل: دمج حرف M مع سهم التحميل المركزي على نمط جوجل والشريط السفلي الموحّد عبر أيقونات النظام والشاشة الرئيسية والأيقونة الأحادية\n• إضافة صفحة هبوط عربية متحركة بمستوى Awwwards داخل المستودع (landing/) تعرض مميزات التطبيق ودليل التثبيت مع صور وفيديوهات عرض حقيقية وتحديث حي لروابط التحميل",
+  "html_url": "https://github.com/MazenMahmoud21/mada-releases/releases/tag/v2.23",
+  "published_at": "2026-12-08T02:26:53Z",
+  "apk_url": "https://github.com/MazenMahmoud21/mada-releases/releases/download/v2.23/mada-browser-release-arm64.apk",
   "apk_name": "mada-browser-release-arm64.apk",
-  "apk_size": 41362335,
-  "apk_sha256": "3059325d462ea7a8bdd3c9907edc3e3dcc050986c1f6b09b9e56ca2b8774644f",
+  "apk_size": 41349539,
+  "apk_sha256": "f5efd539d785e2e2e05c16b19307ec98123398aff5bad3c504f23a6f35525f6b",
   "assets": [
     {
       "name": "mada-browser-release-arm64.apk",
-      "browser_download_url": "https://github.com/MazenMahmoud21/mada-releases/releases/download/v2.22/mada-browser-release-arm64.apk",
-      "size": 41362335,
-      "sha256": "3059325d462ea7a8bdd3c9907edc3e3dcc050986c1f6b09b9e56ca2b8774644f"
+      "browser_download_url": "https://github.com/MazenMahmoud21/mada-releases/releases/download/v2.23/mada-browser-release-arm64.apk",
+      "size": 41349539,
+      "sha256": "f5efd539d785e2e2e05c16b19307ec98123398aff5bad3c504f23a6f35525f6b"
     },
     {
       "name": "mada-browser-release-arm32.apk",
-      "browser_download_url": "https://github.com/MazenMahmoud21/mada-releases/releases/download/v2.22/mada-browser-release-arm32.apk",
-      "size": 38702565,
-      "sha256": "3b5ea08bd602588306a76d9d0cb73ff20a95e59a31a380294c146db3d2615cde"
+      "browser_download_url": "https://github.com/MazenMahmoud21/mada-releases/releases/download/v2.23/mada-browser-release-arm32.apk",
+      "size": 38689765,
+      "sha256": "5f2d613c66ee1c00b253d33e722339ab8d15709e039c4d1a54992e16e5a59484"
     }
   ]
 }
