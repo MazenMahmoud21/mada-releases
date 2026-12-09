@@ -1,27 +1,27 @@
 {
-  "tag_name": "v2.28",
-  "name": "Mada Browser v2.28",
-  "version_name": "2.28",
-  "version_code": 30,
-  "body": "• مشهد بداية سينمائي نقي (بدون نصوص) لانقضاض السهم والتحامه المعدني بحرف M فوق خلفية تجريدية حديثة من موجات الحرير الزجاجي الثلاثية الأبعاد\n• توحيد الخلفية التجريدية المتماوجة في الشاشة الرئيسية بدون أي مدارات كروية، مع شريط بحث علوي مدمج ونظيف بدون زر (+) الزائد\n• ترتيب وتنظيف شامل لتبويبات الإعدادات وصفحة التخصيص، وحصر الجولة التعريفية بأول تثبيت جديد للتطبيق فقط",
-  "html_url": "https://github.com/MazenMahmoud21/mada-releases/releases/tag/v2.28",
-  "published_at": "2026-12-09T04:29:00Z",
+  "tag_name": "v2.29",
+  "name": "Mada Browser v2.29",
+  "version_name": "2.29",
+  "version_code": 31,
+  "body": "• رسم حرف M مكتملاً ومتصلاً بالكامل منذ اللحظة الأولى في شاشة البداية بدون أي تقطيع أو مسح لقلب الحرف عند التحام السهم\n• أداء فائق السلاسة (120FPS) بدون أي تهنيج عبر تجميع الـ Shaders مسبقاً (drawWithCache) وعزل تحميل الواجهة الخلفية عند بدء التشغيل\n• خلفية تجريدية حديثة من موجات الحرير الزجاجي الثلاثية الأبعاد في شاشة البداية والشاشة الرئيسية",
+  "html_url": "https://github.com/MazenMahmoud21/mada-releases/releases/tag/v2.29",
+  "published_at": "2026-12-09T05:29:00Z",
   "apk_url": "https://raw.githubusercontent.com/MazenMahmoud21/mada-releases/main/apks/mada-browser-release-arm64.apk",
   "apk_name": "mada-browser-release-arm64.apk",
-  "apk_size": 41448259,
-  "apk_sha256": "d4717213f457f31d9711db6c1d3211be5713a0fb8a1ac7b2eba21da606496d70",
+  "apk_size": 41443475,
+  "apk_sha256": "8bde17e70201cdba1d647a14eae0d68447d3c5c1fe24c7783fe0e12623b19ba1",
   "assets": [
     {
       "name": "mada-browser-release-arm64.apk",
       "browser_download_url": "https://raw.githubusercontent.com/MazenMahmoud21/mada-releases/main/apks/mada-browser-release-arm64.apk",
-      "size": 41448259,
-      "sha256": "d4717213f457f31d9711db6c1d3211be5713a0fb8a1ac7b2eba21da606496d70"
+      "size": 41443475,
+      "sha256": "8bde17e70201cdba1d647a14eae0d68447d3c5c1fe24c7783fe0e12623b19ba1"
     },
     {
       "name": "mada-browser-release-arm32.apk",
       "browser_download_url": "https://raw.githubusercontent.com/MazenMahmoud21/mada-releases/main/apks/mada-browser-release-arm32.apk",
-      "size": 38788489,
-      "sha256": "bb8f429fd0e67b86c07c767d66647e21494b80fa7abcb02afe60518ae0e320cb"
+      "size": 38783705,
+      "sha256": "6fba119ac9b0009848fdc530f6234b6540b99a510cffcdf07d2771d85bfbee58"
     }
   ]
 }
