@@ -1,27 +1,27 @@
 {
-  "tag_name": "v2.27",
-  "name": "Mada Browser v2.27",
-  "version_name": "2.27",
-  "version_code": 29,
-  "body": "• شاشات ترحيب تفاعلية (Onboarding) من 4 شرائح بحركة Parallax واختيار فوري للمظهر الداكن أو الفاتح واللغة\n• إضافة أيقونة «الرئيسية» (Home) في الشريط السفلي للتنقل الفوري بين الواجهة الرئيسية والمواقع المفتوحة دون إغلاق التبويبات\n• خيار «الجولة التعريفية» في الإعدادات لإعادة استعراض مزايا متصفح مدى في أي وقت",
-  "html_url": "https://github.com/MazenMahmoud21/mada-releases/releases/tag/v2.27",
-  "published_at": "2026-12-09T01:32:00Z",
-  "apk_url": "https://github.com/MazenMahmoud21/mada-releases/releases/download/v2.27/mada-browser-release-arm64.apk",
+  "tag_name": "v2.28",
+  "name": "Mada Browser v2.28",
+  "version_name": "2.28",
+  "version_code": 30,
+  "body": "• مشهد بداية سينمائي نقي (بدون نصوص) لانقضاض السهم والتحامه المعدني بحرف M فوق خلفية تجريدية حديثة من موجات الحرير الزجاجي الثلاثية الأبعاد\n• توحيد الخلفية التجريدية المتماوجة في الشاشة الرئيسية بدون أي مدارات كروية، مع شريط بحث علوي مدمج ونظيف بدون زر (+) الزائد\n• ترتيب وتنظيف شامل لتبويبات الإعدادات وصفحة التخصيص، وحصر الجولة التعريفية بأول تثبيت جديد للتطبيق فقط",
+  "html_url": "https://github.com/MazenMahmoud21/mada-releases/releases/tag/v2.28",
+  "published_at": "2026-12-09T04:25:00Z",
+  "apk_url": "https://github.com/MazenMahmoud21/mada-releases/releases/download/v2.28/mada-browser-release-arm64.apk",
   "apk_name": "mada-browser-release-arm64.apk",
-  "apk_size": 41439703,
-  "apk_sha256": "44682ac363409dd3f4aa9565245c8c84cc5a5ec5aa37f906d0812d2ce19db31b",
+  "apk_size": 41448259,
+  "apk_sha256": "d4717213f457f31d9711db6c1d3211be5713a0fb8a1ac7b2eba21da606496d70",
   "assets": [
     {
       "name": "mada-browser-release-arm64.apk",
-      "browser_download_url": "https://github.com/MazenMahmoud21/mada-releases/releases/download/v2.27/mada-browser-release-arm64.apk",
-      "size": 41439703,
-      "sha256": "44682ac363409dd3f4aa9565245c8c84cc5a5ec5aa37f906d0812d2ce19db31b"
+      "browser_download_url": "https://github.com/MazenMahmoud21/mada-releases/releases/download/v2.28/mada-browser-release-arm64.apk",
+      "size": 41448259,
+      "sha256": "d4717213f457f31d9711db6c1d3211be5713a0fb8a1ac7b2eba21da606496d70"
     },
     {
       "name": "mada-browser-release-arm32.apk",
-      "browser_download_url": "https://github.com/MazenMahmoud21/mada-releases/releases/download/v2.27/mada-browser-release-arm32.apk",
-      "size": 38779929,
-      "sha256": "96f0f66b7ad8840f6587863b4021d4fae4fb794ab8b2c794f7d4f0068b1e8915"
+      "browser_download_url": "https://github.com/MazenMahmoud21/mada-releases/releases/download/v2.28/mada-browser-release-arm32.apk",
+      "size": 38788489,
+      "sha256": "bb8f429fd0e67b86c07c767d66647e21494b80fa7abcb02afe60518ae0e320cb"
     }
   ]
 }
