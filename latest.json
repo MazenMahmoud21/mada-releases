@@ -1,29 +1,27 @@
 {
-  "tag_name": "v2.31.34",
-  "name": "Mada Browser v2.31.34",
-  "version_name": "2.31.34",
-  "version_code": 34,
-  "body": "• خط Alexandria العربي الجديد بالكامل بـ 4 أوزان أصلية داخل التطبيق وحرق الترجمة\n• تطوير واجهة مشغل الفيديو: نافذة ترجمة زجاجية شفافة، أزرار التحميل والقفل والمعادل فوق شريط التقدم، وعنوان سينمائي عند الإيقاف المؤقت\n• إصلاح فتح التريلر بدلاً من الفيلم الحقيقي وتقوية الاستخراج وتجاوز حظر الإعلانات لسيرفرات MegaMax وStreamRuby وUqload وStreamHG وMixDrop وDoodStream وVidara وByse\n• نافذة تحميل فورية خارج التطبيق عند نسخ أو مشاركة الروابط من يوتيوب وغيرها بدون فتح المتصفح\n• ترقية شريط الإشعارات وبطاقات التحميل النشطة بصفّين بدون قص، وتحسين توزيع الخيوط وسرعة التحميل المتزامن لعدة فيديوهات\n• تحميل التحديثات مسبقاً في الخلفية وإشعارك فور جاهزيتها للتثبيت بضغطة واحدة",
-  "html_url": "https://github.com/MazenMahmoud21/mada-releases/releases/tag/v2.31.34",
-  "published_at": "2026-12-17T16:56:11Z",
-  "apk_url": "https://github.com/MazenMahmoud21/mada-releases/releases/download/v2.31.34/mada-browser-release-arm64.apk",
+  "tag_name": "v2.31.35",
+  "name": "Mada Browser v2.31.35",
+  "version_name": "2.31.35",
+  "version_code": 35,
+  "body": "• إصلاح تجمّد الصفحة بعد إغلاق مشغل الفيديو + تحسين ثلاثي المشغّل الموحّد فوق خط التقدم وسحب نظيف للفيديو التالي\n• إيقاف الترجمة افتراضياً مع خيار تفعيلها من الإعدادات أو المشغّل + تسريع المشاهدة أونلاين وتحديث الروابط المنتهية تلقائياً\n• مجلدات موحدة بالرئيسية بجانب مواقع التواصل مع دمج بالضغط المطول + خلفية صورة من المعرض وتدرج عمودي متحرك\n• مكتبة مدمجة تُظهر متابعة المشاهدة فوراً + شريط مجموعات تبويبات مدمج وفتح بالخلفية + أزرار تحميل ومشاهدة ثابتة يميناً\n• تحسينات أداء قصوى للأجهزة الضعيفة وAndroid 8.1+ (توحيد مجمّعات HTTP وتقليل الإقلاع إلى 950ms) وسلاسة 60fps للريلز\n• تقوية أمان الـ APK وتوقيع V2+V3 وملف network_security_config وإغلاق ثغرات TLS وStrandHogg",
+  "html_url": "https://github.com/MazenMahmoud21/mada-releases/releases/tag/v2.31.35",
+  "published_at": "2026-12-17T21:14:00Z",
+  "apk_url": "https://raw.githubusercontent.com/MazenMahmoud21/mada-releases/main/apks/mada-browser-release-arm64.apk",
   "apk_name": "mada-browser-release-arm64.apk",
-  "apk_size": 41764127,
-  "apk_sha256": "8bce488dae298cecbbe66c68d19f10e5326738df487c8b5a4d809cab87fbb076",
+  "apk_size": 41797443,
+  "apk_sha256": "b56dc71ee9b478bed79bc765da3dc8a9716e0f74f49292a4680d7399f8441104",
   "assets": [
     {
       "name": "mada-browser-release-arm64.apk",
-      "browser_download_url": "https://github.com/MazenMahmoud21/mada-releases/releases/download/v2.31.34/mada-browser-release-arm64.apk",
-      "size": 41764127,
-      "sha256": "8bce488dae298cecbbe66c68d19f10e5326738df487c8b5a4d809cab87fbb076",
-      "fallback_url": "https://raw.githubusercontent.com/MazenMahmoud21/mada-releases/main/apks/mada-browser-release-arm64.apk"
+      "browser_download_url": "https://raw.githubusercontent.com/MazenMahmoud21/mada-releases/main/apks/mada-browser-release-arm64.apk",
+      "size": 41797443,
+      "sha256": "b56dc71ee9b478bed79bc765da3dc8a9716e0f74f49292a4680d7399f8441104"
     },
     {
       "name": "mada-browser-release-arm32.apk",
-      "browser_download_url": "https://github.com/MazenMahmoud21/mada-releases/releases/download/v2.31.34/mada-browser-release-arm32.apk",
-      "size": 39104357,
-      "sha256": "b8c73eea443c77cd5b114fc07b9386aa31fa2b8760abab6d77072aacd1c52854",
-      "fallback_url": "https://raw.githubusercontent.com/MazenMahmoud21/mada-releases/main/apks/mada-browser-release-arm32.apk"
+      "browser_download_url": "https://raw.githubusercontent.com/MazenMahmoud21/mada-releases/main/apks/mada-browser-release-arm32.apk",
+      "size": 39137669,
+      "sha256": "2c8478ccacb4be0df15ba9a35fcc8714f44419d4b8ec8326f35d4842d060c2f6"
     }
   ]
 }
