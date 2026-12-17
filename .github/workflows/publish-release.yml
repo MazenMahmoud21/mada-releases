@@ -16,16 +16,28 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Publish GitHub Release with APKs & OTA Manifest
-        uses: softprops/action-gh-release@v2
-        with:
-          tag_name: ${{ github.ref_name }}
-          name: Mada Browser ${{ github.ref_name }}
-          body: |
-            Official Mada Browser ${{ github.ref_name }} release for Android (`arm64-v8a` and `armeabi-v7a`).
-            
-            - **Most modern Android phones (64-bit)**: download `mada-browser-release-arm64.apk`
-            - **Older 32-bit Android phones**: download `mada-browser-release-arm32.apk`
-          files: |
-            apks/mada-browser-release-arm64.apk
-            apks/mada-browser-release-arm32.apk
-            latest.json
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG_NAME: ${{ github.ref_name }}
+        run: |
+          set -euo pipefail
+          NOTES=$(python3 -c 'import json; print(json.load(open("latest.json")).get("body", "Official Mada Browser release."))' || echo "Official Mada Browser ${TAG_NAME} release.")
+          DELAYS=(5 10 20 30 0)
+          for idx in 0 1 2 3 4; do
+            if gh release view "${TAG_NAME}" -R "${GITHUB_REPOSITORY}" >/dev/null 2>&1; then
+              if gh release upload "${TAG_NAME}" apks/mada-browser-release-arm64.apk apks/mada-browser-release-arm32.apk latest.json -R "${GITHUB_REPOSITORY}" --clobber; then
+                exit 0
+              fi
+            else
+              if gh release create "${TAG_NAME}" apks/mada-browser-release-arm64.apk apks/mada-browser-release-arm32.apk latest.json \
+                -R "${GITHUB_REPOSITORY}" \
+                --target "${GITHUB_SHA}" \
+                --title "Mada Browser ${TAG_NAME}" \
+                --notes "$NOTES"; then
+                exit 0
+              fi
+            fi
+            SLEEP_SEC="${DELAYS[$idx]}"
+            [ "$SLEEP_SEC" -gt 0 ] && sleep "$SLEEP_SEC"
+          done
+          exit 1
